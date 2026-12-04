@@ -13,9 +13,9 @@
     "totalStars": 1,
     "totalForks": 1,
     "totalRepos": 14,
-    "commitsLast90Days": 114,
+    "commitsLast90Days": 130,
     "currentStreak": 0,
-    "activeDaysLast30": 1
+    "activeDaysLast30": 0
   },
   "topLanguages": [
     {
@@ -37,31 +37,31 @@
   ],
   "recentActivity": [
     {
-      "repo": "malzinger/github-stats",
-      "commits": 89,
-      "date": "2026-12-01T22:17:47Z"
-    },
-    {
-      "repo": "malzinger/rechenknecht",
-      "commits": 3,
-      "date": "2026-11-01T09:26:41Z"
+      "repo": "malzinger/klarsicht",
+      "commits": 10,
+      "date": "2026-12-03T22:44:38Z"
     },
     {
       "repo": "malzinger/wumms",
-      "commits": 3,
-      "date": "2026-10-31T21:39:31Z"
+      "commits": 6,
+      "date": "2026-12-03T22:44:30Z"
+    },
+    {
+      "repo": "malzinger/rechenknecht",
+      "commits": 6,
+      "date": "2026-12-03T22:44:24Z"
     },
     {
       "repo": "malzinger/beleglese",
-      "commits": 6,
-      "date": "2026-10-31T13:06:23Z"
+      "commits": 12,
+      "date": "2026-12-03T22:44:19Z"
     },
     {
-      "repo": "malzinger/klarsicht",
-      "commits": 9,
-      "date": "2026-09-05T10:56:41Z"
+      "repo": "malzinger/github-stats",
+      "commits": 89,
+      "date": "2026-12-03T03:28:45Z"
     }
   ],
-  "generatedAt": "2026-12-03T03:28:43.396Z",
-  "nextUpdate": "2026-12-04T03:28:43.396Z"
+  "generatedAt": "2026-12-04T04:59:56.250Z",
+  "nextUpdate": "2026-12-05T04:59:56.250Z"
 }
